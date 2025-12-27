@@ -65,6 +65,11 @@ public class People {
     @Column(name = "starship_url")
     private List<String> starshipUrls;
 
+    @Column(name = "created")
+    private Instant created;
+
+    @Column(name = "edited")
+    private Instant edited;
 
     @Column(name = "swapi_url")
     private String swapiUrl;
