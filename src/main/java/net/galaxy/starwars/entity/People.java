@@ -9,7 +9,6 @@ import lombok.Setter;
 import java.time.Instant;
 import java.util.List;
 
-
 @Getter
 @Setter
 @NoArgsConstructor
@@ -22,13 +21,8 @@ public class People {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name = "name")
     private String name;
-
-    @Column(name = "height")
     private Integer height;
-
-    @Column(name = "mass")
     private Integer mass;
 
     @Column(name = "hair_color")
@@ -43,7 +37,6 @@ public class People {
     @Column(name = "birth_year")
     private String birthYear;
 
-    @Column(name = "gender")
     private String gender;
 
     @Column(name = "homeworld_url")
@@ -65,10 +58,7 @@ public class People {
     @Column(name = "starship_url")
     private List<String> starshipUrls;
 
-    @Column(name = "created")
     private Instant created;
-
-    @Column(name = "edited")
     private Instant edited;
 
     @Column(name = "swapi_url")
